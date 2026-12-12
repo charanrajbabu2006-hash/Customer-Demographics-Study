@@ -42,10 +42,9 @@ This project uses Python and data visualization techniques to explore customer d
 This project helped develop practical knowledge of data analytics by exploring customer demographic data and presenting useful insights through Python-based analysis.
 
 ## 👨‍💻 Author
-**Charan Raj Babu**
+**Charan Raj**
 
 **Internship ID:** CIS812
-
 ## 🔗 Project Platform
 GitHub | Google Colab
 
